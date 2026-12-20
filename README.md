@@ -5,7 +5,7 @@ Personal collection of reusable skills for AI coding and writing agents (Antigra
 ## Structure
 
 ```text
-agent-skills/
+skills/
 ├── README.md
 └── skills/
     ├── cbs-academic-writing/
@@ -31,14 +31,14 @@ agent-skills/
 
 ### Global (Antigravity / Gemini)
 ```bash
-git clone https://github.com/thel22ab/agent-skills.git
-cp -R agent-skills/skills/* ~/.gemini/config/skills/
+git clone https://github.com/thel22ab/skills.git
+cp -R skills/skills/* ~/.gemini/config/skills/
 ```
 
 ### Single skill (or workspace-local)
 ```bash
 mkdir -p .agents/skills
-cp -R agent-skills/skills/cbs-academic-writing .agents/skills/
+cp -R skills/skills/cbs-academic-writing .agents/skills/
 ```
 
 ### Optional: `gemini-decision` MCP server
