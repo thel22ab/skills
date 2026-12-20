@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dagens Bar TestFlight Release"
+  short_description: "Build, upload, and verify a Dagens Bar iOS TestFlight build"
+  default_prompt: "Create a Dagens Bar TestFlight release using the configured signing and App Store Connect access."
