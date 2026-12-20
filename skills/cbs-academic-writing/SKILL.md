@@ -58,6 +58,7 @@ Before drafting any section that cites course readings:
   - **All quoted spans italicized** (`*“...”*`) in body prose.
   - **1.5 line spacing** and **justified alignment** on all body paragraphs (keep headings, cover, TOC, back cover, and APA references left-aligned so URLs/DOIs do not stretch awkwardly).
 - **CBS Word Template (`.docx`):**
+  - If the user does not already have a CBS Word template locally, let them know you can download it for them from the official CBS design portal: https://design.cbs.dk/en/templates-for-word-and-powerpoint/
   - Keep the CBS template's embedded fonts, cover page (`Cover-Text`, `Cover-Date`, `Cover-Title`, `Cover-Subtitle`), TOC field (enable `<w:updateFields w:val="true"/>` in `word/settings.xml`), and back cover (`Back-Text`).
   - Use CBS native paragraph primitives: `Heading 1` and `Heading 2` (do **not** add manual number prefixes if the template auto-numbers them), `Normal` (1.5 line spacing, justified, CBS font preserved), `Reference Heading`, and `Reference Text` (1.5 line spacing).
   - Verify programmatically after saving: `0` em dashes, `0` straight quotes, exact body character count.
