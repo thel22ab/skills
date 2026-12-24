@@ -1,6 +1,6 @@
 # Agent Skills
 
-Personal collection of reusable skills for AI coding and writing agents (Antigravity, Codex, Claude Code, Cursor, etc.).
+Personal collection of reusable skills.
 
 ## Structure
 
